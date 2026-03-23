@@ -1,0 +1,36 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             log_demand   R-squared:                       0.005
+Model:                            OLS   Adj. R-squared:                 -0.007
+Method:                 Least Squares   F-statistic:                 1.667e+09
+Date:                Tue, 25 Nov 2025   Prob (F-statistic):               0.00
+Time:                        06:30:24   Log-Likelihood:                -1074.4
+No. Observations:                 850   AIC:                             2171.
+Df Residuals:                     839   BIC:                             2223.
+Df Model:                          10                                         
+Covariance Type:                  HC3                                         
+============================================================================================
+                               coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------------
+Intercept                   -3.0273      0.000  -1.96e+04      0.000      -3.028      -3.027
+log_price                 1.989e+09   4.87e+04   4.08e+04      0.000    1.99e+09    1.99e+09
+log_comp_price           -1.989e+09   4.87e+04  -4.08e+04      0.000   -1.99e+09   -1.99e+09
+log_fill_rate                0.0097    6.3e-07   1.54e+04      0.000       0.010       0.010
+log_remaining_per_day        0.0383   3.88e-07   9.86e+04      0.000       0.038       0.038
+log_page_views              -0.0195   1.45e-06  -1.35e+04      0.000      -0.020      -0.020
+log_unique_visitors         -0.0196   1.21e-06  -1.62e+04      0.000      -0.020      -0.020
+log_ctr                     -0.0069   5.91e-07  -1.17e+04      0.000      -0.007      -0.007
+log_days_until_departure    -0.0463   4.92e-07  -9.42e+04      0.000      -0.046      -0.046
+log_approx_velocity         -0.0791   1.05e-06  -7.53e+04      0.000      -0.079      -0.079
+log_price_to_comp_ratio  -1.989e+09   4.87e+04  -4.08e+04      0.000   -1.99e+09   -1.99e+09
+==============================================================================
+Omnibus:                      503.552   Durbin-Watson:                   2.003
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             6181.547
+Skew:                          -2.471   Prob(JB):                         0.00
+Kurtosis:                      15.252   Cond. No.                     3.08e+12
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+[2] The smallest eigenvalue is 2.6e-20. This might indicate that there are
+strong multicollinearity problems or that the design matrix is singular.

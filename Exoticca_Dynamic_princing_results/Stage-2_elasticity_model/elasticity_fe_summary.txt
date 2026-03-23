@@ -1,0 +1,45 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             log_demand   R-squared:                       0.016
+Model:                            OLS   Adj. R-squared:                 -0.007
+Method:                 Least Squares   F-statistic:                -1.850e-05
+Date:                Tue, 25 Nov 2025   Prob (F-statistic):               1.00
+Time:                        06:31:34   Log-Likelihood:                -1069.9
+No. Observations:                 850   AIC:                             2180.
+Df Residuals:                     830   BIC:                             2275.
+Df Model:                          19                                         
+Covariance Type:              cluster                                         
+============================================================================================================
+                                               coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------------------------
+Intercept                                   -3.0922        nan        nan        nan         nan         nan
+C(destination)[T.Bangkok, Thailand]         -0.1033        nan        nan        nan         nan         nan
+C(destination)[T.Barcelona, Spain]          -0.2127        nan        nan        nan         nan         nan
+C(destination)[T.Dubai, UAE]                -0.1541        nan        nan        nan         nan         nan
+C(destination)[T.Istanbul, Turkey]          -0.1313        nan        nan        nan         nan         nan
+C(destination)[T.Lisbon, Portugal]          -0.2017        nan        nan        nan         nan         nan
+C(destination)[T.Paris, France]              0.0061        nan        nan        nan         nan         nan
+C(destination)[T.Prague, Czech Republic]    -0.0984        nan        nan        nan         nan         nan
+C(destination)[T.Rome, Italy]               -0.1589        nan        nan        nan         nan         nan
+C(destination)[T.Seville, Spain]            -0.2998        nan        nan        nan         nan         nan
+log_price                                 2.258e+09        nan        nan        nan         nan         nan
+log_comp_price                           -2.258e+09        nan        nan        nan         nan         nan
+log_fill_rate                                0.0121      1.516      0.008      0.994      -2.959       2.983
+log_remaining_per_day                        0.0433        nan        nan        nan         nan         nan
+log_page_views                               0.0068        nan        nan        nan         nan         nan
+log_unique_visitors                         -0.0470        nan        nan        nan         nan         nan
+log_ctr                                      0.0031      0.369      0.008      0.993      -0.720       0.726
+log_days_until_departure                    -0.0496        nan        nan        nan         nan         nan
+log_approx_velocity                         -0.0829        nan        nan        nan         nan         nan
+log_price_to_comp_ratio                  -2.258e+09        nan        nan        nan         nan         nan
+==============================================================================
+Omnibus:                      497.770   Durbin-Watson:                   2.000
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             6041.271
+Skew:                          -2.436   Prob(JB):                         0.00
+Kurtosis:                      15.118   Cond. No.                     3.12e+12
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)
+[2] The smallest eigenvalue is 2.54e-20. This might indicate that there are
+strong multicollinearity problems or that the design matrix is singular.

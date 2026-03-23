@@ -1,0 +1,12 @@
+{
+  "demand_col": "demand",
+  "price_col": "avg_adr",
+  "n_rows": 1581,
+  "n_segments": 24,
+  "beta_global_mean": 0.3983,
+  "beta_global_hdi_3%": 0.0478,
+  "beta_global_hdi_97%": 0.7393,
+  "segment_elasticities_file": "stage2_hotel_elasticity/stage2_hbm_segment_elasticities.csv",
+  "global_summary_file": "stage2_hotel_elasticity/stage2_hbm_global_summary.csv",
+  "posterior_file": "stage2_hotel_elasticity/stage2_hbm_elasticity_posterior.nc"
+}

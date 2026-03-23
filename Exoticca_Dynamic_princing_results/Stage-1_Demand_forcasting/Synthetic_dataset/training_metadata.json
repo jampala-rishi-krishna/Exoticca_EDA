@@ -1,0 +1,31 @@
+{
+  "train_metrics": {
+    "mae": 0.026055847419084458,
+    "rmse": 0.09932043790567105,
+    "r2": 0.9981596461978365
+  },
+  "val_metrics": {
+    "mae": 0.0941502540750227,
+    "rmse": 0.1407432310180061,
+    "r2": 0.9960930329966301
+  },
+  "test_metrics": {
+    "mae": 0.08675140312997437,
+    "rmse": 0.12666945573175276,
+    "r2": 0.9967816003116492
+  },
+  "cv_mae_mean": 0.10981931816903323,
+  "cv_mae_std": 0.016409081735151036,
+  "best_params": {
+    "objective": "poisson",
+    "learning_rate": 0.05,
+    "n_estimators": 2000,
+    "num_leaves": 31,
+    "max_depth": 12,
+    "min_child_samples": 20,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "random_state": 42,
+    "n_jobs": -1
+  }
+}

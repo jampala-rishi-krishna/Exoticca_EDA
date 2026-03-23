@@ -1,0 +1,13 @@
+feature,coef_ridge
+log_total_guests,0.8688346461277614
+log_demand_rollmean_30,0.40895062598039356
+hotel_Resort Hotel,0.34801025588654777
+log_demand_rollmean_7,0.3408585469926844
+log_days_from_start,0.10508878023584324
+log_adr_rollmean_30,0.01638463801164875
+arrival_month,0.008849528484703741
+log_adr_rollmean_7,-0.004421074083462785
+log_price,-0.01289051507065328
+arrival_weekday,-0.025167746521215
+log_cancellation_rate,-0.09472903735500744
+log_med_lead_time,-0.1358618191940209

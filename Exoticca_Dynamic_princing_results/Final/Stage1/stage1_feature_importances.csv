@@ -1,0 +1,18 @@
+feature,importance
+demand_to_roll7,5727
+cancellation_rate,4030
+demand_rollmean_7,3920
+total_guests,3767
+days_from_start,2185
+med_lead_time,2026
+adr_to_roll7,1756
+demand_rollmean_30,1630
+avg_adr,1254
+adr_rollmean_7,1000
+adr_rollmean_30,955
+arrival_week,871
+arrival_weekday,662
+arrival_month,202
+hotel__City Hotel,57
+is_weekend_arrival,4
+hotel__Resort Hotel,0

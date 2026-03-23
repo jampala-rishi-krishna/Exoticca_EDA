@@ -1,0 +1,29 @@
+{
+  "params": {
+    "Intercept": -3.027304130528431,
+    "log_price": 1989379004.7086282,
+    "log_comp_price": -1989379004.234366,
+    "log_fill_rate": 0.009706526934764677,
+    "log_remaining_per_day": 0.03827837181354948,
+    "log_page_views": -0.01953938291182141,
+    "log_unique_visitors": -0.01957506903126383,
+    "log_ctr": -0.006914983327045684,
+    "log_days_until_departure": -0.04630968661959492,
+    "log_approx_velocity": -0.0790919780217339,
+    "log_price_to_comp_ratio": -1989379004.7247312
+  },
+  "bse": {
+    "Intercept": 0.00015430851349141576,
+    "log_price": 48723.81132658965,
+    "log_comp_price": 48723.811310007695,
+    "log_fill_rate": 6.295202863704209e-07,
+    "log_remaining_per_day": 3.8826168846944063e-07,
+    "log_page_views": 1.4511772823480475e-06,
+    "log_unique_visitors": 1.211836516930331e-06,
+    "log_ctr": 5.909055393173996e-07,
+    "log_days_until_departure": 4.917413202439548e-07,
+    "log_approx_velocity": 1.0500388931384527e-06,
+    "log_price_to_comp_ratio": 48723.81132515061
+  },
+  "rsquared": 0.005003788067353354
+}

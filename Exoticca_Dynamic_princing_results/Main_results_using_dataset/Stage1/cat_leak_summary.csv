@@ -1,0 +1,7 @@
+col,nunique,frac_variance_explained
+ODPairID,206,1.0
+DestAirportID,86,0.41989373393551027
+DestCityMarketID,67,0.4156551493929038
+OriginAirportID,83,0.31727719758665374
+OriginCityMarketID,62,0.3114494740236337
+Carrier,24,0.07236706943277789

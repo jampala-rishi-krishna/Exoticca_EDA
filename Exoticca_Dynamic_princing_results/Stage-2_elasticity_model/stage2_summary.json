@@ -1,0 +1,21 @@
+{
+  "ols_elasticity_price": {
+    "coef": 1989379004.7086282,
+    "se": 48723.81132658965,
+    "t": 40829.708320107966,
+    "p": 0.0
+  },
+  "ols_elasticity_competitor": {
+    "coef": -1989379004.234366,
+    "se": 48723.811310007695,
+    "t": -40829.70832426967,
+    "p": 0.0
+  },
+  "ridge_alpha": 1000.0,
+  "en_alpha": 0.4208286114407704,
+  "n_train": 850,
+  "n_test": 150,
+  "bootstrap_ci_file": "artifacts/elasticity_bootstrap_ci.csv",
+  "segment_elasticities_file": "artifacts/segment_elasticities.csv",
+  "scenario_simulations_file": "artifacts/elasticity_scenario_simulations.csv"
+}
